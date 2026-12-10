@@ -14,7 +14,7 @@ primary_region = 'cdg'
 [http_service]
   internal_port = 3000
   force_https = true
-  auto_stop_machines = "stop"
+  auto_stop_machines = "suspend"
   auto_start_machines = true
   # Keep at least one machine warm: a cold start adds latency to the very
   # first paid call an agent makes, which is exactly the call you don't
