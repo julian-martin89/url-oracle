@@ -237,7 +237,7 @@ and CDP's facilitator — this server never holds a Solana keypair.
   "mcpServers": {
     "url-oracle": {
       "type": "http",
-      "url": "https://url-oracle.fly.dev/mcp",
+      "url": "https://url-oracle.vectorhublab.com/mcp",
       "headers": {
         "Authorization": "Bearer 0xYourAgentWalletAddress"
       }
@@ -256,7 +256,7 @@ import { ExactEvmScheme } from "@x402/evm/exact/client";
 
 const mcpClient = new Client({ name: "my-agent", version: "1.0.0" });
 await mcpClient.connect(
-  new StreamableHTTPClientTransport(new URL("https://url-oracle.fly.dev/mcp")),
+  new StreamableHTTPClientTransport(new URL("https://url-oracle.vectorhublab.com/mcp")),
 );
 
 const x402Client = wrapMCPClientWithPaymentFromConfig(mcpClient, {
