@@ -19,7 +19,7 @@ primary_region = 'cdg'
   # Keep at least one machine warm: a cold start adds latency to the very
   # first paid call an agent makes, which is exactly the call you don't
   # want to fumble.
-  min_machines_running = 1
+  min_machines_running = 0
   processes = ['app']
 
   [[http_service.checks]]
